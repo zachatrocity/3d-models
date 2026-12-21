@@ -8,7 +8,7 @@ Print flat, then fold into a thin box and secure seven integral snaps. Intended 
 - V5 successfully printed and assembled in ABS, confirmed by the owner on December 21, 2026. This is an initial assembly result, not fatigue/lifetime testing.
 - Earlier V4 broke at the end-root fold beside the orange artwork. V5 pulls that artwork edge back 3.5 mm, increasing the structural-color border from 1 to 4.5 mm. Other geometry is unchanged. The successful test does not prove the exact failure mechanism.
 - Native closed-solid, final-state interference and exported-mesh checks passed. No CAD check proves physical strength or folding reliability.
-- PLA/A1 mini is not yet physically validated.
+- A1 mini PLA version has been sliced and queued for its first test; physical fold durability remains unverified.
 
 ## Dimensions
 - Main folded envelope: 68.7 × 94.2 × 8.5 mm; end overlaps increase maximum depth to 9.3 mm.
@@ -37,3 +37,8 @@ Logical3: BandColor → black (tested magenta).
 Let the plate release safely; support panels when removing the very thin net. Graphic stays outside. Gently bend rounded corners rather than sharply crease. Fasten the internal long seam, then bottom, insert cards, close top. Stop if a fold cracks or a snap requires force. Repeated opening durability is unverified; do not assume injection-molded living-hinge life. No sharp-corner sealing/waterproofing claim.
 
 Attribution and licensing status: [RIGHTS.md](../../RIGHTS.md).
+
+## A1 mini / PLA project
+`exports/Pokemon-fold-up-v5-A1mini-source.3mf` is a separate source project with resolved A1 mini0.4mm/PLA profiles, white/red/black logical material regions and a180×180mm layout. Model and prime-tower extrusion bounds checked within the bed. Re-slice and verify your actual spool assignments. The P2S ABS project must not be sent directly to an A1 mini.
+
+A1 slice estimate:50m26s,about14.3g,9layers,220°C nozzle/65°C textured plate. Bambu PLA Basic for white, Generic PLA for red and black. These are test settings, not a claim that the ABS fold performance transfers to PLA. No pre-sliced G-code or printer connection information is committed.
