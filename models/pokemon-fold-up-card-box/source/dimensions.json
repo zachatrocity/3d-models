@@ -1,0 +1,20 @@
+{
+  "panel_thickness": 0.6,
+  "fold_thickness": 0.2,
+  "fold_length": 3.0,
+  "neutral_bend_radius": 1.909859317102744,
+  "outer_bend_radius": 2.009859317102744,
+  "overlap_offset": 0.8,
+  "return_fold_length": 4.256637061435917,
+  "seam_inner_fold_length": 1.7433629385640825,
+  "corner_recess": 0.8,
+  "snap_head_width": 1.7,
+  "snap_head_length": 3.7,
+  "face_flat_width": 64.68028136579451,
+  "back_flat_height": 90.18028136579451,
+  "outer_body_depth": 8.5,
+  "side_flat_width": 4.480281365794512,
+  "seam_flat_start": 149.06448840174212,
+  "front_flat_start": 75.16056273158902,
+  "end_lip_start": 101.91719979302493
+}

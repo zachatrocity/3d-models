@@ -1,0 +1,107 @@
+[
+  {
+    "file": "NetCore.stl",
+    "triangles": 1092,
+    "components": 1,
+    "boundary_or_nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "volume_mm3": 6855.321794526308,
+    "bounds": [
+      [
+        33.59014,
+        27.26308,
+        0.0
+      ],
+      [
+        190.06448,
+        152.91721,
+        1.8
+      ]
+    ],
+    "sha256": "980909d6d32d16f4fb925f84cbb3213dad43e569834ec211cd9db11dc3c92cfe"
+  },
+  {
+    "file": "TopColor.stl",
+    "triangles": 148,
+    "components": 1,
+    "boundary_or_nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "volume_mm3": 778.45078481378,
+    "bounds": [
+      [
+        36.0,
+        98.09014,
+        0.0
+      ],
+      [
+        98.68028,
+        130.68028,
+        0.4
+      ]
+    ],
+    "sha256": "7424e75fca9a1cb3e8bd9625f17d325b44e38997ac9c2162589cc7b0f16737bc"
+  },
+  {
+    "file": "BottomColor.stl",
+    "triangles": 148,
+    "components": 1,
+    "boundary_or_nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "volume_mm3": 866.2031727685367,
+    "bounds": [
+      [
+        36.0,
+        46.0,
+        0.0
+      ],
+      [
+        98.68028,
+        82.09014,
+        0.4
+      ]
+    ],
+    "sha256": "e061c38cda6bcdb2db6fec5a11c14abfb288de37b452a7c37065af2c9f710097"
+  },
+  {
+    "file": "BandColor.stl",
+    "triangles": 688,
+    "components": 1,
+    "boundary_or_nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "volume_mm3": 352.8873244521114,
+    "bounds": [
+      [
+        36.0,
+        76.09018,
+        0.0
+      ],
+      [
+        98.68028,
+        104.0901,
+        0.4
+      ]
+    ],
+    "sha256": "5a45423f82d6d5edb0905143f88f51de363037774e0c9fb7d8d77ceeb909db8d"
+  },
+  {
+    "file": "ButtonColor.stl",
+    "triangles": 700,
+    "components": 1,
+    "boundary_or_nonmanifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "volume_mm3": 125.63276859493818,
+    "bounds": [
+      [
+        57.34194,
+        80.09041,
+        0.0
+      ],
+      [
+        77.33834,
+        100.08987,
+        0.4
+      ]
+    ],
+    "sha256": "1424b88569cb755b27d66dce33d696a868da1bf2bf4faccb9d758b4eca30453b"
+  }
+]

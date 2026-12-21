@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "text": "{\n  \"boolean_ms\": 877.496,\n  \"budget_exceeded\": false,\n  \"budget_s\": 240.0,\n  \"checked\": 21,\n  \"count\": 0,\n  \"interferences\": [],\n  \"ms\": 260.803,\n  \"pairs_candidate\": 44,\n  \"pairs_cleared\": 2,\n  \"pairs_intersected\": 42,\n  \"pairs_not_checked\": 0,\n  \"skipped_pairs\": 0,\n  \"slowest\": [\n    {\n      \"a\": \"TopColor\",\n      \"b\": \"BandColor\",\n      \"boolean_ms\": 120.015,\n      \"ms\": 235.254,\n      \"tessellate_ms\": 76.289\n    },\n    {\n      \"a\": \"BottomColor\",\n      \"b\": \"BandColor\",\n      \"boolean_ms\": 117.373,\n      \"ms\": 235.03,\n      \"tessellate_ms\": 71.342\n    },\n    {\n      \"a\": \"BandColor\",\n      \"b\": \"ButtonColor\",\n      \"boolean_ms\": 49.951,\n      \"ms\": 132.164,\n      \"tessellate_ms\": 48.938\n    },\n    {\n      \"a\": \"Back\",\n      \"b\": \"ButtonColor\",\n      \"boolean_ms\": 34.299,\n      \"ms\": 40.58,\n      \"tessellate_ms\": 0.0\n    },\n    {\n      \"a\": \"Back\",\n      \"b\": \"TopColor\",\n      \"boolean_ms\": 36.952,\n      \"ms\": 38.981,\n      \"tessellate_ms\": 0.0\n    },\n    {\n      \"a\": \"Back\",\n      \"b\": \"BottomColor\",\n      \"boolean_ms\": 25.528,\n      \"ms\": 27.401,\n      \"tessellate_ms\": 0.0\n    },\n    {\n      \"a\": \"Front\",\n      \"b\": \"TopReturnFold\",\n      \"boolean_ms\": 20.852,\n      \"ms\": 25.587,\n      \"tessellate_ms\": 0.0\n    },\n    {\n      \"a\": \"RightFrontFold\",\n      \"b\": \"TopReturnFold\",\n      \"boolean_ms\": 19.839,\n      \"ms\": 25.321,\n      \"tessellate_ms\": 0.0\n    }\n  ],\n  \"tessellate_ms\": 196.568,\n  \"threads\": 16,\n  \"truncated\": false,\n  \"unchecked\": []\n}",
+      "type": "text"
+    }
+  ]
+}

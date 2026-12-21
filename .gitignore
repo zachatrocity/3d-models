@@ -1,0 +1,7 @@
+.DS_Store
+*.bak
+__pycache__/
+**/generated/
+*.gcode
+*.gcode.3mf
+.env*
