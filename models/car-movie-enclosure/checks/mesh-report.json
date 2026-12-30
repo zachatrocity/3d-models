@@ -1,0 +1,50 @@
+{
+  "Base.stl": {
+    "triangles": 4146,
+    "vertices": 2023,
+    "connected_components": 1,
+    "non_two_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 142513.0582199598,
+    "bbox": {
+      "min": [
+        3.552713678800501e-15,
+        5.3258338778717796e-21,
+        6.098130572105774e-22
+      ],
+      "max": [
+        160.0,
+        110.0,
+        47.0
+      ]
+    },
+    "sha256": "db6e1598290a3c2f50bf66bbe9b2efbf8cb1143976d5cac8262c2f0a9638eae5",
+    "weld_tolerance_mm": 1e-05,
+    "passed": true
+  },
+  "Lid.stl": {
+    "triangles": 1380,
+    "vertices": 640,
+    "connected_components": 1,
+    "non_two_manifold_edges": 0,
+    "inconsistent_winding_edges": 0,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 49062.52786314583,
+    "bbox": {
+      "min": [
+        0.0,
+        -5.684341886080802e-14,
+        47.0
+      ],
+      "max": [
+        160.0,
+        110.0,
+        50.0
+      ]
+    },
+    "sha256": "60125c36e08bd871cd3d4aef8d72da4428d16a35ae74a1a3ca218c1596c8f50b",
+    "weld_tolerance_mm": 1e-05,
+    "passed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "source/assembled.json": "60d0f5cb67e3da809a9beee70f9124222feb26081c8a29c743d6241525800984",
+  "source/assembled.sc": "19367817da890e2e074fd2cb9f9223c8787e457dae6a6972e8835892c0f6eee7",
+  "source/build.py": "af775a441f699a5918ac47d93cb1ea9fdd3e0c3e04c5cec09a0cfdf9b82c7653",
+  "source/cad_rpc.py": "0c973fde9394cbf9cc61312b5d337fa2b4b5e070ab41e8068dadfb5c783d31c0",
+  "source/check_mesh.py": "3ed6319872515c3f1d0af46788d02e3a6829a3f6af0d39c51ce080e7f2d6e6a1",
+  "source/dimensions.json": "41e83a781b23cc37870a6bbe210fbed445c31a5b310ee2e3d82ed1c0593ef477",
+  "source/exploded.sc": "1a65f5ceddba372c85c44a6b1a927b164d4c590805e2453db28cda2879b73466",
+  "source/verify.py": "39c9fd60af3108ae8ecaf186dc4d543cc24e645b0164b34acc0e8eff75eee6c1",
+  "exports/Base.3mf": "f12d138dc3532779527159e69fb923d15ea03e3e0ceae48fff9aac076d099cb8",
+  "exports/Base.step": "d7db84de58e96d3eab7226eedd74dfc0389f166fde4db9c61b5a3003abf4a0c7",
+  "exports/Base.stl": "db6e1598290a3c2f50bf66bbe9b2efbf8cb1143976d5cac8262c2f0a9638eae5",
+  "exports/Lid.3mf": "d8f5756478486b7c974e634cb0967c54ddaa1cc2c67c05e76ed1820ce987cbbf",
+  "exports/Lid.step": "af264d4ca68ef41165f1f530e0a43e122496d7aa6c470c41222791d215afeea8",
+  "exports/Lid.stl": "60125c36e08bd871cd3d4aef8d72da4428d16a35ae74a1a3ca218c1596c8f50b",
+  "exports/assembly.step": "c4a050511900650d9f5e9285d2c3208084f565dbb32dbd0373e1f4afc22add98",
+  "previews/assembled.png": "52944ee4a61364c80f69ed84f4fd8d6a9daa25fe5960fe9b69da7a7e2de142b1",
+  "previews/cable-exit.png": "a4dc14dc3651bf25792da2a5008eb589093042f4c0485d0e8b65643b16e47339",
+  "previews/exploded.png": "f6073dd99cbb7d58e642a9009d1aeff77d45ef3dddd014e6b5af26ebfe598f52",
+  "previews/interior.png": "db6e2918abccfe50412d5b88355e1c03504dfbe745a16823487b771254d7fc81"
+}

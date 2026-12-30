@@ -1,0 +1,28 @@
+{
+  "bodies": 2,
+  "ms": 92.873824,
+  "near": [
+    {
+      "a": "Base",
+      "b": "PiEnvelope",
+      "distance_mm": 0.10000000005623733,
+      "from": [
+        83.18724529052304,
+        65.516347122793,
+        8.999999999943762
+      ],
+      "to": [
+        83.18724529052304,
+        65.516347122793,
+        9.1
+      ]
+    }
+  ],
+  "nearest": {},
+  "overlaps": [],
+  "pairs_checked": 3,
+  "pairs_pruned": 3,
+  "pairs_reused": 0,
+  "truncated": false,
+  "unchecked": []
+}
