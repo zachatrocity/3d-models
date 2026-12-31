@@ -1,0 +1,27 @@
+{
+  "boolean_ms": 17.39,
+  "budget_exceeded": false,
+  "budget_s": 240.0,
+  "checked": 2,
+  "count": 0,
+  "interferences": [],
+  "ms": 123.749,
+  "pairs_candidate": 1,
+  "pairs_cleared": 0,
+  "pairs_intersected": 1,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+    {
+      "a": "Base",
+      "b": "Lid",
+      "boolean_ms": 17.39,
+      "ms": 94.978,
+      "tessellate_ms": 12.719
+    }
+  ],
+  "tessellate_ms": 12.719,
+  "threads": 1,
+  "truncated": false,
+  "unchecked": []
+}

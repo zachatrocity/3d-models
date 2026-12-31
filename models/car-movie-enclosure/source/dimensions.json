@@ -1,0 +1,58 @@
+{
+  "outer_mm": [
+    160,
+    110,
+    50
+  ],
+  "cavity_nominal_mm": [
+    154,
+    104,
+    44
+  ],
+  "parameters": {
+    "wall": 3,
+    "floor_thickness": 3,
+    "base_height": 47,
+    "lid_thickness": 3,
+    "lid_clearance_diameter": 3.4,
+    "lid_pilot_diameter": 2.6,
+    "pi_pilot_diameter": 2.1,
+    "pi_standoff_height": 6,
+    "cable_exit_width": 40,
+    "cable_exit_height": 19
+  },
+  "pi_origin": [
+    80,
+    65,
+    9
+  ],
+  "pi_hole_spacing": [
+    58,
+    23
+  ],
+  "converter_provisional_envelope": {
+    "corner": [
+      15,
+      15,
+      12
+    ],
+    "size": [
+      65,
+      40,
+      25
+    ]
+  },
+  "adapter_provisional_envelope": {
+    "corner": [
+      80,
+      30,
+      9
+    ],
+    "size": [
+      45,
+      35,
+      20
+    ]
+  },
+  "note": "Fixed layout. Named dimensions drive individual features, not arbitrary whole-case resizing."
+}
